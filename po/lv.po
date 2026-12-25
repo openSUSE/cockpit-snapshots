@@ -16,12 +16,13 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Cockpit manifest2po\n"
+"X-Generator: Weblate 2026.12.2\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-01-13 09:39+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-25 18:48+0000\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <https://l10n.opensuse.org/projects/cockpit/cockpit-"
+"snapshots/lv/>\n"
 "Language: lv\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
@@ -29,94 +30,94 @@ msgstr ""
 #: org.opensuse.cockpit_snapshots.metainfo.xml:6
 #: org.opensuse.cockpit_snapshots.metainfo.xml:8
 msgid "A cockpit module for managing snapper snapshots"
-msgstr ""
+msgstr "Cockpit modulis snapper momentuzņēmumu pārvaldībai"
 
 #: src/dashboard.tsx:38
 msgid "A reboot is needed to complete the rollback"
-msgstr ""
+msgstr "Lai pabeigtu atritināšanu, jāpārstartē"
 
 #: src/snapshot_diff.tsx:198
 msgid "Added Files"
-msgstr ""
+msgstr "Pievienotās datnes"
 
 #: src/snapshot_diff.tsx:174
 msgid "Added Packages"
-msgstr ""
+msgstr "Pievienotās pakotnes"
 
 #: src/index.html:20
 msgid "Cockpit Snapshots"
-msgstr ""
+msgstr "Cockpit momentuzņēmumi"
 
 #: src/compare_dialog.tsx:38 src/compare_dialog.tsx:72 src/dashboard.tsx:68
 #: src/snapshot_diff.tsx:230
 msgid "Compare Snapshots"
-msgstr ""
+msgstr "Salīdzināt momentuzņēmumus"
 
 #: src/snapshot_diff.tsx:168
 msgid "Downgraded Packages"
-msgstr ""
+msgstr "Pazeminātās pakotnes"
 
 #: src/snapshot_diff.tsx:187
 msgid "Modified Files"
-msgstr ""
+msgstr "Mainītās datnes"
 
 #: src/snapshot_diff.tsx:160
 msgid "No changes found"
-msgstr ""
+msgstr "Izmaiņas nav atrastas"
 
 #: src/compare_dialog.tsx:46 src/compare_dialog.tsx:59
 msgid "Please select a value"
-msgstr ""
+msgstr "Atlasiet vērtību"
 
 #: src/dashboard.tsx:41
 msgid "Reboot"
-msgstr ""
+msgstr "Pārstartēt"
 
 #: src/snapshot_diff.tsx:204
 msgid "Removed Files"
-msgstr ""
+msgstr "Noņemtās datnes"
 
 #: src/snapshot_diff.tsx:180
 msgid "Removed Packages"
-msgstr ""
+msgstr "Noņemtās pakotnes"
 
 #: src/dashboard.tsx:147
 msgid "Rollback to post"
-msgstr ""
+msgstr "Atritināt uz stāvokli pēc izmaiņām"
 
 #: src/dashboard.tsx:146
 msgid "Rollback to pre"
-msgstr ""
+msgstr "Atritināt uz stāvokli pirms izmaiņām"
 
 #: src/dashboard.tsx:150
 msgid "Rollback to snapshot"
-msgstr ""
+msgstr "Atritināt uz momentuzņēmumu"
 
 #: src/dashboard.tsx:35
 msgid "Rolled back successfully"
-msgstr ""
+msgstr "Atritināts"
 
 #: src/dashboard.tsx:95
 msgid "Snapshot Configs"
-msgstr ""
+msgstr "Momentuzņēmumu konfigurācijas"
 
 #: src/dashboard.tsx:126 src/snapshot_diff.tsx:220 src/snapshot_diff.tsx:234
 #: src/manifest.json:0 org.opensuse.cockpit_snapshots.metainfo.xml:5
 msgid "Snapshots"
-msgstr ""
+msgstr "Momentuzņēmumi"
 
 #: src/dashboard.tsx:35
 msgid "There was an error"
-msgstr ""
+msgstr "Radās kļūda"
 
 #: src/snapshot_diff.tsx:162
 msgid "Updated Packages"
-msgstr ""
+msgstr "Atjauninātās pakotnes"
 
 #: src/compare_dialog.tsx:54
 msgid "With"
-msgstr ""
+msgstr "Ar"
 
 #: src/dashboard.tsx:80
 msgid "sndiff is not installed"
-msgstr ""
+msgstr "sndiff nav instalēts"
